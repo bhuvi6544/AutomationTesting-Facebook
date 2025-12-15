@@ -1,0 +1,8 @@
+<suite name="Selenium Suite">
+    <test name="Login Test">
+        <classes>
+            <class name="testCases.TestLogin">
+       </class>
+		</classes>
+	</test>
+</suite>
